@@ -229,7 +229,7 @@ export default function HomePage() {
         <p>
           Built with Next.js &amp; Google Gemini ·{" "}
           <a
-            href="https://github.com/contact-shreyas/revenuxe-ai-intern-assessment"
+            href="https://github.com/contact-shreyas/AI-Engineer-Intern-Assessment"
             target="_blank"
             rel="noopener noreferrer"
           >
